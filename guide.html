@@ -164,7 +164,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <div class="bar-in">
     <a class="brand" href="#top"><img src="guide/img/app-icon.png" alt="">My Finances Planner <span class="hide-s" style="color:var(--muted);font-weight:500">· User Guide</span></a>
     <span class="spacer"></span>
-    <a class="btn" href="My_Finances_Planner_User_Guide.pdf?v=20261121" download>
+    <a class="btn" href="My_Finances_Planner_User_Guide.pdf?v=20261204" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
       PDF
     </a>
@@ -179,9 +179,9 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
     <div class="chips"><span class="chip">iPhone</span><span class="chip">iPhone Duo</span><span class="chip">iPad</span><span class="chip">Mac</span><span class="chip">Apple Watch</span></div>
     <div class="hero-cta">
       <a class="btn" href="#start">Start reading</a>
-      <a class="btn ghost" href="My_Finances_Planner_User_Guide.pdf?v=20261121" download>Download PDF</a>
+      <a class="btn ghost" href="My_Finances_Planner_User_Guide.pdf?v=20261204" download>Download PDF</a>
     </div>
-    <div class="updated">Updated November 2026 · No technical knowledge needed</div>
+    <div class="updated">Updated December 2026 · No technical knowledge needed</div>
   </div>
   <figure class="hero-shot"><img src="guide/img/overview-iphone.jpg" alt="Overview screen on iPhone showing income, planned remaining, current remaining and unpaid for the cycle"></figure>
 </div>
@@ -297,8 +297,12 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
       <p>When a bill is due today or late, a warning card at the top lists it with its real date (for example, Aug 1).</p>
       <h3>History &amp; breakdown</h3>
       <p>The breakdown chart splits the cycle by category. On iPad, Mac and iPhone Duo you also get the last 12 cycles as bars or a line.</p>
-      <h3>Export PDF</h3>
-      <p>Tap <strong>Export PDF</strong> to save or share a summary of the cycle you're viewing: income, paid and unpaid payments, expenses by category, and what's left.</p>
+      <h3>Export: PDF or Excel</h3>
+      <p>Tap <strong>Export</strong> and choose:</p>
+      <ul>
+        <li><strong>PDF report</strong> — a summary of the cycle you're viewing: income, paid and unpaid payments, expenses by category, and what's left.</li>
+        <li><strong>Excel workbook</strong> — one sheet per tab (Overview, Income, Payments, Installments, Expenses, Savings, Cards, Salary &amp; EOS) for one cycle, one year or everything. Totals are real Excel formulas, lists have filter buttons, and paid and unpaid payments are coloured. If you show another currency, you can export in AED or in that currency.</li>
+      </ul>
     </div>
     <figure><img src="guide/img/pdf-export.jpg" alt="Cycle report ready to share as PDF" loading="lazy"><figcaption>A cycle report, ready to share.</figcaption></figure>
   </div>
@@ -348,6 +352,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
     <li><strong>Owed</strong> is everything you've marked as paid from that card. <strong>Remaining</strong> is the limit minus what's owed.</li>
     <li>When you add a payment or expense, set <strong>Paid from</strong> to <strong>Credit Card</strong> and pick the card.</li>
     <li>The app creates the card's bill as a payment on its due day in the next cycle. Paying that bill clears what's owed, and partial payments reduce it.</li>
+    <li>Moved a purchase to an instalment plan (EPP) with your bank? Edit the expense and turn off <strong>Add to next month's card payment</strong>. It still counts against the card's limit, but it isn't added to the card's next payment. Each card has its own starting value under <strong>Auto-add usage to next payment</strong> when you edit the card.</li>
     <li>If a charge would push a card below zero, you'll get a warning before saving.</li>
     <li>Delete a card and its payments and expenses stay — they simply go back to <strong>Income</strong>.</li>
   </ul>
@@ -373,6 +378,10 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <h2><span class="n">8</span>Expenses &amp; category caps</h2>
   <p class="sub">Everyday spending inside a cycle — groceries, fuel, food, shopping.</p>
   <p>Add the name, amount, date, category and an optional note. Categories include Grocery, Fuel, Food, Shopping and Other, or create your own. Expenses can be paid from Income, a credit card, or savings, and they reduce <strong>Current remaining</strong> on Overview.</p>
+  <h3>Templates</h3>
+  <p>Add the same expense often? Fill it in once and tap <strong>Save as template</strong>. Next time, tap <strong>From template</strong> at the top of Add Expense to fill in the name, amount, category and note. Edit or delete templates in <strong>Settings → Categories → Expense templates</strong>.</p>
+  <h3>Category icons</h3>
+  <p>Every category shows a coloured icon in Payments, Expenses and Overview, and its bars on Overview use the same colour. Common names like Rent, Fuel or Grocery get an icon automatically; others show their first letter. Pick your own in <strong>Settings → Categories → Category icons</strong>.</p>
   <h3>Monthly caps</h3>
   <p>In <strong>Settings → Expense category caps</strong>, set a monthly limit per category (leave it blank for no limit). The Expenses tab warns you when a category goes over.</p>
   <div class="figs">
@@ -441,12 +450,14 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
     <div>
       <h3>Currency &amp; exchange rates</h3>
       <p>Amounts are stored in AED and shown in the currency you choose — USD, EUR, GBP, SAR, QAR and others. Tap <strong>Refresh live rates</strong> when you're online, or edit any rate yourself. Check with your bank when an exact conversion matters.</p>
+      <p>For AED, the app shows the new UAE dirham sign. Prefer the letters? Choose <strong>AED</strong> under <strong>Dirham sign</strong>. Wallet passes, notifications and calendar events always use “AED”.</p>
       <h3>Reminders &amp; calendar</h3>
       <p>Turn on <strong>Payment Reminders</strong> and choose how many days before the due date to be notified. <strong>Export to Calendar</strong> adds your due dates to Calendar.</p>
       <h3>Year tools</h3>
       <p>Copy payments or income from one year into the next, so January planning takes seconds.</p>
       <h3>Also in Settings</h3>
       <ul>
+        <li><strong>Categories</strong> — category icons and expense templates.</li>
         <li><a href="#backup">Backup &amp; restore</a> under <strong>Data Transfer</strong>.</li>
         <li><strong>Danger Zone</strong> — reset all app data. This is permanent.</li>
         <li><strong>About</strong> — privacy policy, this guide, and Contact Developer.</li>
@@ -462,7 +473,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <p class="sub">Keep a copy of everything in a single file.</p>
   <p>In <strong>Settings → Data Transfer</strong>, tap <strong>Export Backup (JSON)</strong> and save the file somewhere safe, like iCloud Drive or Files. To restore, tap <strong>Import Backup (JSON)</strong> and pick the file.</p>
   <h3>What's included</h3>
-  <p>Income, payments, installments, expenses, savings, credit cards, savings goals, salary, end-of-service settings and advances, which card or goal each payment and expense was paid from, categories, category caps — and all your other profiles.</p>
+  <p>Income, payments, installments, expenses, savings, credit cards, savings goals, salary, end-of-service settings and advances, which card or goal each payment and expense was paid from, categories, category caps, expense templates, category icons, the card payment setting of each expense — and all your other profiles.</p>
   <h3>How restoring works</h3>
   <ul>
     <li>The backup's main profile is restored into the profile you're currently using, replacing its data.</li>
@@ -499,6 +510,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <p>With iCloud on and the same Apple ID on each device, your changes appear everywhere. Give sync a few minutes after installing, and stay on Wi-Fi after big imports so it can finish.</p>
   <ul>
     <li>Select the same profile on each device to see the same numbers.</li>
+    <li>Your categories, caps, expense templates and category icons sync too.</li>
     <li>Keep every device on the latest version of the app so cards, goals and links sync correctly.</li>
     <li>Your data stays in your own iCloud account. It isn't sent to us or sold.</li>
   </ul>
@@ -516,7 +528,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
       <tr><td>Credit cards</td><td>1</td><td class="y">Unlimited</td></tr>
       <tr><td>Apple Wallet pass</td><td>—</td><td class="y">✓</td></tr>
       <tr><td>Backup export &amp; import</td><td>—</td><td class="y">✓</td></tr>
-      <tr><td>Cycle PDF export &amp; calendar export</td><td>—</td><td class="y">✓</td></tr>
+      <tr><td>PDF and Excel export &amp; calendar export</td><td>—</td><td class="y">✓</td></tr>
       <tr><td>Copy to next year</td><td>—</td><td class="y">✓</td></tr>
     </tbody>
   </table>
@@ -566,13 +578,23 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
     <li>Backups now include everything: credit cards, savings goals, end-of-service settings and advances, which card or goal paid for what, category caps, and all your profiles.</li>
     <li>Sharper Wallet pass icon, and security improvements for the Wallet pass.</li>
   </ul>
+  <h3>2.7 <span>December 2026</span></h3>
+  <ul>
+    <li>The new UAE dirham sign, with the option to keep showing “AED”.</li>
+    <li>Coloured <a href="#expenses">category icons</a> in Payments, Expenses and Overview.</li>
+    <li><a href="#expenses">Expense templates</a>: save an expense and add it again in one tap.</li>
+    <li>Choose whether a card expense goes into the <a href="#cards">card's next payment</a> — handy for bank instalment plans.</li>
+    <li><a href="#overview">Excel export</a>: a cycle, a year or everything, one sheet per tab.</li>
+    <li>Categories, caps and templates now sync between iPhone, iPad and Mac.</li>
+    <li>No more reminders for payments you've already marked paid.</li>
+  </ul>
 </section>
 </main>
 </div>
 
 <footer>
   <div class="in">
-    <span>© 2026 My Finances Planner · Updated November 2026</span>
+    <span>© 2026 My Finances Planner · Updated December 2026</span>
     <span>Questions? <a href="mailto:support@myfinplan.app">support@myfinplan.app</a> · <a href="privacy/">Privacy policy</a></span>
   </div>
 </footer>
