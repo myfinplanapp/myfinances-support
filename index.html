@@ -68,6 +68,13 @@ h2{font-size:clamp(28px,4vw,40px); letter-spacing:-.025em; line-height:1.1; marg
 
 .shots{display:flex; gap:18px; overflow-x:auto; padding:4px 2px 18px; scroll-snap-type:x mandatory}
 .shots img{flex:0 0 auto; width:240px; border-radius:22px; border:1px solid var(--line); scroll-snap-align:start}
+.shots.land img{width:min(460px,82vw); border-radius:16px}
+.shots.watch img{width:190px; border:0; border-radius:0}
+.shots[hidden]{display:none}
+.tabs{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 20px}
+.tab{font:inherit; font-size:15px; font-weight:600; color:var(--muted); background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:8px 16px; cursor:pointer}
+.tab:hover{color:var(--text)}
+.tab.on{color:#fff; background:var(--accent, #2f7bf6); border-color:transparent}
 
 .devices{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
 .plat{color:var(--muted); font-size:14px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; margin:26px 0 12px}
@@ -165,17 +172,59 @@ footer a{color:var(--muted)}
 <section>
   <div class="in">
     <h2>Take a look.</h2>
-    <p class="sub">Swipe through the app.</p>
-    <div class="shots">
-      <img src="guide/img/store/01-overview.jpg" alt="Overview" loading="lazy">
-      <img src="guide/img/store/02-add-expense.jpg" alt="Add an expense with templates" loading="lazy">
-      <img src="guide/img/store/03-export.jpg" alt="Export to PDF or Excel" loading="lazy">
-      <img src="guide/img/store/04-payments.jpg" alt="Payments" loading="lazy">
-      <img src="guide/img/store/05-cards.jpg" alt="Credit cards" loading="lazy">
-      <img src="guide/img/store/06-savings.jpg" alt="Savings goals" loading="lazy">
-      <img src="guide/img/store/07-salary-eos.jpg" alt="Salary and end of service" loading="lazy">
-      <img src="guide/img/store/08-arrange-tabs.jpg" alt="Arrange the tabs" loading="lazy">
-      <img src="guide/img/store/09-widgets.jpg" alt="Home Screen widgets" loading="lazy">
+    <p class="sub">Pick a device and swipe through the app.</p>
+    <div class="tabs" role="tablist" aria-label="Device"><button type="button" role="tab" class="tab on" aria-selected="true" data-set="mac">Mac</button><button type="button" role="tab" class="tab" aria-selected="false" data-set="ipad">iPad</button><button type="button" role="tab" class="tab" aria-selected="false" data-set="iphone">iPhone</button><button type="button" role="tab" class="tab" aria-selected="false" data-set="duo">iPhone Duo</button><button type="button" role="tab" class="tab" aria-selected="false" data-set="watch">Apple Watch</button></div>
+    <div class="sets">
+      <div class="shots land" data-set="mac">
+        <img src="guide/img/store/mac/01-overview.jpg" alt="Mac: Overview" loading="lazy">
+        <img src="guide/img/store/mac/02-add-expense.jpg" alt="Mac: Add expense" loading="lazy">
+        <img src="guide/img/store/mac/03-expenses.jpg" alt="Mac: Expenses" loading="lazy">
+        <img src="guide/img/store/mac/04-export.jpg" alt="Mac: Export" loading="lazy">
+        <img src="guide/img/store/mac/05-payments.jpg" alt="Mac: Payments" loading="lazy">
+        <img src="guide/img/store/mac/06-cards.jpg" alt="Mac: Cards" loading="lazy">
+        <img src="guide/img/store/mac/07-savings.jpg" alt="Mac: Savings" loading="lazy">
+        <img src="guide/img/store/mac/08-salary-eos.jpg" alt="Mac: Salary eos" loading="lazy">
+      </div>
+      <div class="shots land" data-set="ipad" hidden>
+        <img src="guide/img/store/ipad/01-overview.jpg" alt="iPad: Overview" loading="lazy">
+        <img src="guide/img/store/ipad/02-add-expense.jpg" alt="iPad: Add expense" loading="lazy">
+        <img src="guide/img/store/ipad/03-expenses.jpg" alt="iPad: Expenses" loading="lazy">
+        <img src="guide/img/store/ipad/04-export.jpg" alt="iPad: Export" loading="lazy">
+        <img src="guide/img/store/ipad/05-payments.jpg" alt="iPad: Payments" loading="lazy">
+        <img src="guide/img/store/ipad/06-cards.jpg" alt="iPad: Cards" loading="lazy">
+        <img src="guide/img/store/ipad/07-savings.jpg" alt="iPad: Savings" loading="lazy">
+        <img src="guide/img/store/ipad/08-salary-eos.jpg" alt="iPad: Salary eos" loading="lazy">
+        <img src="guide/img/store/ipad/09-arrange-tabs.jpg" alt="iPad: Arrange tabs" loading="lazy">
+        <img src="guide/img/store/ipad/10-widgets.jpg" alt="iPad: Widgets" loading="lazy">
+      </div>
+      <div class="shots port" data-set="iphone" hidden>
+        <img src="guide/img/store/iphone/01-overview.jpg" alt="iPhone: Overview" loading="lazy">
+        <img src="guide/img/store/iphone/02-add-expense.jpg" alt="iPhone: Add expense" loading="lazy">
+        <img src="guide/img/store/iphone/03-export.jpg" alt="iPhone: Export" loading="lazy">
+        <img src="guide/img/store/iphone/04-payments.jpg" alt="iPhone: Payments" loading="lazy">
+        <img src="guide/img/store/iphone/05-cards.jpg" alt="iPhone: Cards" loading="lazy">
+        <img src="guide/img/store/iphone/06-savings.jpg" alt="iPhone: Savings" loading="lazy">
+        <img src="guide/img/store/iphone/07-salary-eos.jpg" alt="iPhone: Salary eos" loading="lazy">
+        <img src="guide/img/store/iphone/08-arrange-tabs.jpg" alt="iPhone: Arrange tabs" loading="lazy">
+        <img src="guide/img/store/iphone/09-widgets.jpg" alt="iPhone: Widgets" loading="lazy">
+      </div>
+      <div class="shots land" data-set="duo" hidden>
+        <img src="guide/img/store/duo/01-overview.jpg" alt="iPhone Duo: Overview" loading="lazy">
+        <img src="guide/img/store/duo/02-add-expense.jpg" alt="iPhone Duo: Add expense" loading="lazy">
+        <img src="guide/img/store/duo/03-export.jpg" alt="iPhone Duo: Export" loading="lazy">
+        <img src="guide/img/store/duo/04-payments.jpg" alt="iPhone Duo: Payments" loading="lazy">
+        <img src="guide/img/store/duo/05-cards.jpg" alt="iPhone Duo: Cards" loading="lazy">
+        <img src="guide/img/store/duo/06-savings.jpg" alt="iPhone Duo: Savings" loading="lazy">
+        <img src="guide/img/store/duo/07-arrange-tabs.jpg" alt="iPhone Duo: Arrange tabs" loading="lazy">
+        <img src="guide/img/store/duo/08-widgets.jpg" alt="iPhone Duo: Widgets" loading="lazy">
+      </div>
+      <div class="shots watch" data-set="watch" hidden>
+        <img src="guide/img/store/watch/overview.png" alt="Apple Watch: Overview" loading="lazy">
+        <img src="guide/img/store/watch/overview-tiles.png" alt="Apple Watch: Overview tiles" loading="lazy">
+        <img src="guide/img/store/watch/due-this-cycle.png" alt="Apple Watch: Due this cycle" loading="lazy">
+        <img src="guide/img/store/watch/face.png" alt="Apple Watch: Face" loading="lazy">
+        <img src="guide/img/store/watch/face-2.png" alt="Apple Watch: Face 2" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
@@ -227,5 +276,14 @@ footer a{color:var(--muted)}
     <span><a href="guide.html">User guide</a> · <a href="privacy/">Privacy</a> · <a href="mailto:support@myfinplan.app">Contact</a></span>
   </div>
 </footer>
+<script>
+document.querySelectorAll('.tabs .tab').forEach(function(b){
+  b.addEventListener('click',function(){
+    var k=b.dataset.set;
+    document.querySelectorAll('.tabs .tab').forEach(function(t){var on=t===b;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});
+    document.querySelectorAll('.sets .shots').forEach(function(s){s.hidden=s.dataset.set!==k; if(!s.hidden) s.scrollLeft=0});
+  });
+});
+</script>
 </body>
 </html>
