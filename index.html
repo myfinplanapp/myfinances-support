@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>My Finances Planner — plan your money around payday</title>
-<meta name="description" content="My Finances Planner shows what's left this pay cycle after bills, installments, card spending and everyday expenses. For Mac, iPad, iPhone and Apple Watch.">
+<meta name="description" content="My Finances Planner shows what's left this pay cycle after bills, installments, card spending and everyday expenses. For Mac, iPad, iPhone, iPhone Duo and Apple Watch.">
 <meta property="og:title" content="My Finances Planner">
-<meta property="og:description" content="See what's left this pay cycle — on Mac, iPad, iPhone and Apple Watch.">
+<meta property="og:description" content="See what's left this pay cycle — on Mac, iPad, iPhone, iPhone Duo and Apple Watch.">
 <meta property="og:image" content="https://myfinplan.app/guide/img/og-image.jpg">
 <meta property="og:url" content="https://myfinplan.app/">
 <link rel="canonical" href="https://myfinplan.app/">
@@ -44,17 +44,14 @@ img{max-width:100%; display:block}
 .btn.ghost{background:transparent; border:1px solid var(--line)}
 .btn svg{width:20px; height:20px}
 
-.hero{display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; padding-top:64px; padding-bottom:40px}
+.hero{display:grid; grid-template-columns:1fr; gap:40px; align-items:center; padding-top:64px; padding-bottom:40px}
 .eyebrow{color:var(--accent-2); font-weight:600; font-size:14px; letter-spacing:.05em; text-transform:uppercase}
 h1{font-size:clamp(38px,6vw,64px); line-height:1.02; letter-spacing:-.03em; margin:12px 0 18px}
 .lede{font-size:20px; color:var(--muted); margin:0 0 28px; max-width:30em}
 .cta{display:flex; gap:12px; flex-wrap:wrap; align-items:center}
 .small{color:var(--muted); font-size:14px; margin-top:18px}
-.phones{position:relative; height:560px}
-.phones img{position:absolute; width:250px; border-radius:24px; border:1px solid var(--line); box-shadow:0 30px 70px rgba(0,0,0,.55)}
-.phones .a{left:6%; top:40px; transform:rotate(-5deg)}
-.phones .b{right:4%; top:0; z-index:2}
-.phones img.framed{width:285px; border:0; border-radius:0; box-shadow:none}
+.lineup{margin:6px auto 0; max-width:1100px}
+.lineup img{width:100%; height:auto}
 
 section{padding:64px 0; border-top:1px solid var(--line)}
 h2{font-size:clamp(28px,4vw,40px); letter-spacing:-.025em; line-height:1.1; margin:0 0 10px}
@@ -76,7 +73,7 @@ h2{font-size:clamp(28px,4vw,40px); letter-spacing:-.025em; line-height:1.1; marg
 .tab:hover{color:var(--text)}
 .tab.on{color:#fff; background:var(--accent, #2f7bf6); border-color:transparent}
 
-.devices{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+.devices{display:grid; grid-template-columns:repeat(5,1fr); gap:14px}
 .plat{color:var(--muted); font-size:14px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; margin:26px 0 12px}
 .dev{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:18px}
 .dev b{display:block; margin-bottom:4px}
@@ -108,8 +105,6 @@ footer a{color:var(--muted)}
   .hero{grid-template-columns:1fr; padding-top:36px}
   .brand span{display:none}
   .bar nav{gap:14px}
-  .phones{height:430px}
-  .phones img{width:190px}
   .features,.help{grid-template-columns:1fr}
   .devices,.social{grid-template-columns:repeat(2,1fr)}
   .social .s:last-child:nth-child(odd){grid-column:1/-1}
@@ -137,7 +132,7 @@ footer a{color:var(--muted)}
 <main id="top">
 <div class="in hero">
   <div>
-    <div class="eyebrow">For Mac, iPad, iPhone &amp; Apple Watch</div>
+    <div class="eyebrow">For Mac, iPad, iPhone, iPhone Duo &amp; Apple Watch</div>
     <h1>Plan your money around payday.</h1>
     <p class="lede">See what's left this pay cycle after bills, installments, card spending and everyday expenses — not just this calendar month.</p>
     <div class="cta" id="get">
@@ -148,10 +143,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="small">Free to start. Pro unlocks more profiles, cards, Wallet pass and backups · <a href="#guides">Read the guide</a></div>
   </div>
-  <div class="phones" aria-hidden="true">
-    <img class="a framed" src="guide/img/iphone-add-expense.png" alt="">
-    <img class="b framed" src="guide/img/iphone-overview.png" alt="">
-  </div>
+  <div class="lineup"><img src="guide/img/hero-devices.png" alt="My Finances Planner on Mac, iPad, iPhone, iPhone Duo and Apple Watch" width="2390" height="1460"></div>
 </div>
 
 <section id="features">
@@ -237,7 +229,8 @@ footer a{color:var(--muted)}
     <div class="devices">
       <div class="dev"><img class="devimg" src="guide/img/dev/mac.png" alt="" loading="lazy"><b>Mac</b><span>Full app and desktop widgets.</span></div>
       <div class="dev"><img class="devimg" src="guide/img/dev/ipad.png" alt="" loading="lazy"><b>iPad</b><span>Room for charts and history.</span></div>
-      <div class="dev"><img class="devimg" src="guide/img/dev/duo.png" alt="" loading="lazy"><b>iPhone &amp; iPhone Duo</b><span>Home Screen widgets and Apple Wallet.</span></div>
+      <div class="dev"><img class="devimg" src="guide/img/dev/iphone.png" alt="" loading="lazy"><b>iPhone</b><span>Home Screen and Lock Screen widgets, and Apple Wallet.</span></div>
+      <div class="dev"><img class="devimg" src="guide/img/dev/duo.png" alt="" loading="lazy"><b>iPhone Duo</b><span>Open on the large inner screen, or closed on the outer screen.</span></div>
       <div class="dev"><img class="devimg" src="guide/img/dev/watch.png" alt="" loading="lazy"><b>Apple Watch</b><span>What's left, on your wrist.</span></div>
     </div>
   </div>
@@ -259,7 +252,7 @@ footer a{color:var(--muted)}
     <h2>Help &amp; support.</h2>
     <p class="sub">We're happy to help.</p>
     <div class="help four" id="guides">
-      <div class="h"><h3>Mac, iPad, iPhone &amp; Watch guide</h3><p>Billing cycles to backups, Wallet pass and iCloud sync, with screenshots.</p><a class="link" href="guide.html">Open the guide →</a> · <a class="link" href="guide.html#faq">Questions</a></div>
+      <div class="h"><h3>Mac, iPad, iPhone, iPhone Duo &amp; Apple Watch guide</h3><p>Billing cycles to backups, Wallet pass and iCloud sync, with screenshots.</p><a class="link" href="guide.html">Open the guide →</a> · <a class="link" href="guide.html#faq">Questions</a></div>
       <div class="h"><h3>Contact us</h3><p>Email us and include your device (for example Mac or iPhone) and app version.</p><a class="link" href="mailto:support@myfinplan.app">support@myfinplan.app</a></div>
     </div>
     <div class="privacy" style="margin-top:16px">
