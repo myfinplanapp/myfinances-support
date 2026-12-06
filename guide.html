@@ -70,6 +70,7 @@ strong{color:#fff; font-weight:620}
 figure{margin:0}
 figure img{border-radius:18px; border:1px solid var(--line); background:#000}
 figure.mac img{border-radius:12px}
+figure.framed img{border:0; background:none; border-radius:0}
 figcaption{color:var(--muted); font-size:13.5px; margin-top:8px; text-align:center}
 .figs{display:grid; grid-template-columns:repeat(2, minmax(0,250px)); gap:18px; margin:18px 0}
 
@@ -164,7 +165,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <div class="bar-in">
     <a class="brand" href="#top"><img src="guide/img/app-icon.png" alt="">My Finances Planner <span class="hide-s" style="color:var(--muted);font-weight:500">· User Guide</span></a>
     <span class="spacer"></span>
-    <a class="btn" href="My_Finances_Planner_User_Guide.pdf?v=20261204" download>
+    <a class="btn" href="My_Finances_Planner_User_Guide.pdf?v=20261206" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
       PDF
     </a>
@@ -179,11 +180,11 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
     <div class="chips"><span class="chip">iPhone</span><span class="chip">iPhone Duo</span><span class="chip">iPad</span><span class="chip">Mac</span><span class="chip">Apple Watch</span></div>
     <div class="hero-cta">
       <a class="btn" href="#start">Start reading</a>
-      <a class="btn ghost" href="My_Finances_Planner_User_Guide.pdf?v=20261204" download>Download PDF</a>
+      <a class="btn ghost" href="My_Finances_Planner_User_Guide.pdf?v=20261206" download>Download PDF</a>
     </div>
     <div class="updated">Updated December 2026 · No technical knowledge needed</div>
   </div>
-  <figure class="hero-shot"><img src="guide/img/overview-iphone.jpg" alt="Overview screen on iPhone showing income, planned remaining, current remaining and unpaid for the cycle"></figure>
+  <figure class="framed hero-shot"><img src="guide/img/iphone-overview.png" alt="Overview screen on iPhone showing income, planned remaining, current remaining and unpaid for the cycle"></figure>
 </div>
 
 <div class="wrap">
@@ -304,9 +305,9 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
         <li><strong>Excel workbook</strong> — one sheet per tab (Overview, Income, Payments, Installments, Expenses, Savings, Cards, Salary &amp; EOS) for one cycle, one year or everything. Totals are real Excel formulas, lists have filter buttons, and paid and unpaid payments are coloured. If you show another currency, you can export in AED or in that currency.</li>
       </ul>
     </div>
-    <figure><img src="guide/img/pdf-export.jpg" alt="Export menu with PDF report and Excel workbook" loading="lazy"><figcaption>Export a PDF report or an Excel workbook.</figcaption></figure>
+    <figure class="framed"><img src="guide/img/iphone-export.png" alt="Export menu with PDF report and Excel workbook" loading="lazy"><figcaption>Export a PDF report or an Excel workbook.</figcaption></figure>
   </div>
-  <figure style="margin-top:18px; max-width:520px"><img src="guide/img/duo.jpg" alt="Overview on iPhone Duo with the last 12 cycles chart" loading="lazy"><figcaption>On larger screens like iPhone Duo, Overview adds the last-12-cycles chart.</figcaption></figure>
+  <figure class="framed" style="margin-top:18px; max-width:520px"><img src="guide/img/duo-overview.png" alt="Overview on iPhone Duo, open and closed" loading="lazy"><figcaption>On iPhone Duo, use the app open on the large inner screen or closed on the outer screen.</figcaption></figure>
 </section>
 
 <section id="income">
@@ -341,7 +342,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <h3>Filters &amp; search</h3>
   <p>Use <strong>Due this cycle</strong> to focus on what matters now, or the full year when you need the big picture.</p>
   <div class="card tip"><span class="label">Tip</span><p>Mark a <strong>Savings</strong>-category payment as paid and the app asks where it should go. It then appears in Savings and on your Wallet pass.</p></div>
-  <figure class="mac" style="margin-top:18px"><img src="guide/img/mac-payments.jpg" alt="Adding a payment on Mac" loading="lazy"><figcaption>Adding a bill on Mac: due day, category, every month or selected months.</figcaption></figure>
+  <figure class="framed mac" style="margin-top:18px"><img src="guide/img/mac-payments.png" alt="Payments on Mac" loading="lazy"><figcaption>Payments on Mac: due days, categories, and paid or unpaid at a glance.</figcaption></figure>
 </section>
 
 <section id="cards">
@@ -369,7 +370,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
       <h3>Catch up in one tap</h3>
       <p>Mark a later month paid and the app asks whether to mark <strong>this month only</strong> or <strong>all previous months plus this one</strong>.</p>
     </div>
-    <figure><img src="guide/img/installments.jpg" alt="Installments on iPhone" loading="lazy"><figcaption>Progress and month switches for each plan.</figcaption></figure>
+    <figure class="framed"><img src="guide/img/iphone-installments.png" alt="Installments on iPhone" loading="lazy"><figcaption>Progress and month switches for each plan.</figcaption></figure>
   </div>
   <figure class="mac" style="margin-top:18px"><img src="guide/img/mac-installments.jpg" alt="Catching up an installment plan on Mac" loading="lazy"><figcaption>On Mac: mark this month, or all previous months plus this one.</figcaption></figure>
 </section>
@@ -385,10 +386,10 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <h3>Monthly caps</h3>
   <p>In <strong>Settings → Expense category caps</strong>, set a monthly limit per category (leave it blank for no limit). The Expenses tab warns you when a category goes over.</p>
   <div class="figs">
-    <figure><img src="guide/img/expenses.jpg" alt="Expenses with category icons on iPhone" loading="lazy"><figcaption>Expenses with their category icons.</figcaption></figure>
+    <figure class="framed"><img src="guide/img/iphone-expenses.png" alt="Expenses with category icons on iPhone" loading="lazy"><figcaption>Expenses with their category icons.</figcaption></figure>
     <figure><img src="guide/img/caps.jpg" alt="Monthly category caps in Settings" loading="lazy"><figcaption>Caps per category.</figcaption></figure>
   </div>
-  <figure class="mac" style="margin-top:18px"><img src="guide/img/mac-expense.jpg" alt="Adding an expense on Mac with Save as template" loading="lazy"><figcaption>Adding an expense on Mac, with Save as template.</figcaption></figure>
+  <figure class="framed mac" style="margin-top:18px"><img src="guide/img/mac-add-expense.png" alt="Adding an expense on Mac with a template and the card payment switch" loading="lazy"><figcaption>Adding an expense on Mac: start from a template and choose whether it goes into next month's card payment.</figcaption></figure>
 </section>
 
 <section id="savings">
@@ -402,7 +403,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
       <h3>Spending from savings</h3>
       <p>When a payment or expense is <strong>Paid from → Savings</strong>, you can pick which goal it comes out of, or leave it unallocated.</p>
     </div>
-    <figure><img src="guide/img/savings.jpg" alt="Savings with goals on iPhone" loading="lazy"><figcaption>Goals and progress.</figcaption></figure>
+    <figure class="framed"><img src="guide/img/iphone-savings.png" alt="Savings with goals on iPhone" loading="lazy"><figcaption>Goals and progress.</figcaption></figure>
   </div>
 </section>
 
@@ -421,7 +422,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
   <h3>Advances</h3>
   <p>If you've taken advances against end of service, add them with a date. <strong>Net EOS</strong> is the estimate after those deductions.</p>
   <div class="figs">
-    <figure><img src="guide/img/eos.jpg" alt="Salary and EOS on iPhone" loading="lazy"><figcaption>Country, employment type and salary.</figcaption></figure>
+    <figure class="framed"><img src="guide/img/iphone-salary-eos.png" alt="Salary and EOS on iPhone" loading="lazy"><figcaption>Country, employment type and salary.</figcaption></figure>
     <figure><img src="guide/img/eos-advances.jpg" alt="Service period, advances and net EOS" loading="lazy"><figcaption>Service period, advances and net EOS.</figcaption></figure>
   </div>
   <div class="card note"><span class="label">Note</span><p>Estimates are for planning only — confirm final amounts with your employer or official guidance. They're always calculated in AED, so changing the display currency doesn't change the estimate.</p></div>
@@ -440,7 +441,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
       <p>On iPhone it opens Wallet directly. On Mac, the app builds the pass for you to add.</p>
       <div class="card tip"><span class="label">Tip</span><p>The pass doesn't update itself. After paying bills, open Overview, then add a fresh pass and delete the old one in Wallet.</p></div>
     </div>
-    <figure><img src="guide/img/wallet.jpg" alt="Wallet pass showing remaining this cycle" loading="lazy"><figcaption>Remaining this cycle, savings and unpaid count.</figcaption></figure>
+    <figure class="framed"><img src="guide/img/duo-wallet.png" alt="Adding the My Finances Planner pass to Apple Wallet" loading="lazy"><figcaption>Remaining this cycle, savings and unpaid count.</figcaption></figure>
   </div>
 </section>
 
@@ -501,7 +502,7 @@ footer .in{max-width:var(--maxw); margin:0 auto; padding:28px 20px 48px; display
       <p>The Watch app shows current and planned remaining, unpaid count, cards and what's due this cycle. Add the watch-face widget for remaining, unpaid and your first card at a glance. Keep your iPhone nearby with the app installed.</p>
       <div class="card tip"><span class="label">Tip</span><p>Widgets and the Watch update when you open Overview. If they show zeros or old numbers, open Overview on iPhone or Mac and wait a few seconds — on Watch, tap Refresh.</p></div>
     </div>
-    <figure><img src="guide/img/watch.jpg" alt="Apple Watch showing remaining and unpaid" loading="lazy" style="border-radius:22px"><figcaption>What's left, on your wrist.</figcaption></figure>
+    <figure class="framed"><img src="guide/img/watch-overview.png" alt="Apple Watch showing remaining and unpaid" loading="lazy"><figcaption>What's left, on your wrist.</figcaption></figure>
   </div>
 </section>
 
